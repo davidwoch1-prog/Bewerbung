@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Bewerbungsformular – Hochzeit meiner Schwester 💍</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      padding: 40px;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #e75480;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #e75480;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #d1446f;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bewerbungsformular 💍</h1>
+    <p>Bitte ehrlich ausfüllen, nur so können wir sicherstellen, dass du für die Feier zugelassen wirst 😌</p>
+    <form action="mailto:DEINE.EMAIL@adresse.com" method="post" enctype="text/plain">
+      <label>Vollständiger Name:</label>
+      <input type="text" name="Name" required>
+      
+      <label>Alter:</label>
+      <input type="number" name="Alter" min="18" max="99">
+
+      <label>Lieblingsgetränk 🍹:</label>
+      <input type="text" name="Getränk">
+
+      <label>Magst du Aperol?</label>
+      <select name="Aperol">
+        <option>Ja</option>
+        <option>Nein</option>
+        <option>Nur im Sommer</option>
+      </select>
+
+      <label>Magst du Französisch?</label>
+      <select name="Französisch">
+        <option>Ja</option>
+        <option>Nein</option>
+        <option>Kommt drauf an 😏</option>
+      </select>
+
+      <label>Hältst du lange Autofahrten aus?</label>
+      <select name="Autofahrten">
+        <option>Ja</option>
+        <option>Nein</option>
+        <option>Nur mit Snacks</option>
+      </select>
+
+      <label>Kannst du tanzen?</label>
+      <select name="Tanzen">
+        <option>Ja</option>
+        <option>Nein</option>
+        <option>Nur nach dem 3. Drink</option>
+      </select>
+
+      <label>Lieblingslied zum Mitsingen 🎶:</label>
+      <input type="text" name="Lied">
+
+      <label>Notfall-Snack:</label>
+      <input type="text" name="Snack">
+
+      <button type="submit">Bewerbung absenden</button>
+    </form>
+  </div>
+</body>
+</html>
